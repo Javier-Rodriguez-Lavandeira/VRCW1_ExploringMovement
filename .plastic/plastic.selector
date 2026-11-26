@@ -1,0 +1,4 @@
+repository "VRCW1_ExploringMovement/VRCW1_ExploringMovement@20066766651739@cloud"
+  path "/"
+    br "/main"
+    co "/main"
